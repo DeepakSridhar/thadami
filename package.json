@@ -1,8 +1,8 @@
 {
-  "name": "cadence-travel-companion",
+  "name": "thadami-travel-companion",
   "version": "1.0.0",
   "private": true,
-  "description": "Cadence Travel Companion — Web + Capacitor Android App",
+  "description": "Thadami Travel Companion — Web + Capacitor Android App",
   "scripts": {
     "sync:web": "node -e \"const fs=require('fs'),p=require('path');fs.rmSync('www',{recursive:true,force:true});fs.mkdirSync('www',{recursive:true});for(const f of ['index.html','manifest.json','sw.js'])fs.copyFileSync(f,p.join('www',f));for(const d of ['css','js','assets'])fs.cpSync(d,p.join('www',d),{recursive:true});\"",
     "android:init": "npm run sync:web && npx cap add android && npx cap sync android",

@@ -1,10 +1,10 @@
 /* ======================================================================
-   Cadence Offline Service Worker (PWA + Android Web App)
+   Thadami Offline Service Worker (PWA + Android Web App)
    Caches the full app shell, modules, styles & destination imagery so
    itineraries, hikes, and checklists work offline (Big Sur, flights, MTR).
    ====================================================================== */
 
-const CACHE_NAME = 'cadence-cache-v11';
+const CACHE_NAME = 'thadami-cache-v1';
 const CORE_ASSETS = [
   './',
   './index.html',

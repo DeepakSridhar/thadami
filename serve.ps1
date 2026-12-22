@@ -7,7 +7,7 @@ $listener = New-Object System.Net.HttpListener
 $prefix = "http://localhost:$Port/"
 $listener.Prefixes.Add($prefix)
 $listener.Start()
-Write-Host "Cadence Web Prototype running at $prefix (Ctrl+C to stop)"
+Write-Host "Thadami Web App running at $prefix (Ctrl+C to stop)"
 
 $mimeTypes = @{
   '.html' = 'text/html; charset=utf-8'

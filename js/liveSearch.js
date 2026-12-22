@@ -1,5 +1,5 @@
 /* ======================================================================
-   Cadence Live Destination Search (Zero API Keys Required!)
+   Thadami Live Destination Search (Zero API Keys Required!)
    Powered by:
    - OpenStreetMap Nominatim (geocoding & destination search)
    - Overpass API (real nearby hotels, hikes, viewpoints, sights & fuel)

@@ -1,6 +1,6 @@
-# Cadence — Travel Companion (Web App Prototype)
+# Thadami — Travel Companion (Web & Android App)
 
-**Cadence** is an interactive travel companion prototype built specifically for **short stays, packed schedules, car-free 24h layovers**, and **local weekend/long weekend getaways**.
+**Thadami** is an interactive travel companion built specifically for **short stays, packed schedules, car-free 24h layovers**, and **local weekend/long weekend getaways**.
 
 ## What’s Included in Prototype v1
 - **Flagship 24h Car-Free Layover Mode** — Preloaded itineraries for **Zurich**, **Seattle**, **Tokyo (HND)**, and **Lisbon**, plus multi-day **Swiss Alps (Lucerne & Interlaken)** and **San Juan Islands** escapes.

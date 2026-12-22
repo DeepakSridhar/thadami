@@ -1,5 +1,5 @@
 /* ======================================================================
-   Cadence Timeline & Smart Planning Engine
+   Thadami Timeline & Smart Planning Engine
    Handles minute-by-minute schedule recalculation, pace compression,
    airport return buffer checks, density analytics & Markdown/JSON export.
    ====================================================================== */

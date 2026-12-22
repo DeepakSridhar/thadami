@@ -1,5 +1,5 @@
 /* ======================================================================
-   Cadence Interactive SVG Transit & Route Map
+   Thadami Interactive SVG Transit & Route Map
    Zero external CDN dependency — crisp schematic alpine/city map with
    color-coded public transit legs, walking rings, hiking zones & click sync.
    ====================================================================== */

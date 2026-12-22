@@ -1,5 +1,5 @@
 /* ======================================================================
-   Cadence Travel Data — Realistic Car-Free Layovers & Weekend Getaways
+   Thadami Travel Data — Realistic Car-Free Layovers & Weekend Getaways
    All transit times, fares, trail stats, lockers & stays are curated
    for short stays and packed, public-transport-first schedules.
    ====================================================================== */

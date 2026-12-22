@@ -1,6 +1,6 @@
 {
-  "appId": "io.github.deepaksridhar.cadence",
-  "appName": "Cadence",
+  "appId": "io.github.deepaksridhar.thadami",
+  "appName": "Thadami",
   "webDir": "www",
   "server": {
     "androidScheme": "https"

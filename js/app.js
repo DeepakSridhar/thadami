@@ -1,5 +1,5 @@
 /* ======================================================================
-   Cadence Web App Prototype — Main Interactive Controller
+   Thadami Web App — Main Interactive Controller
    Supports desktop web + live Android Companion Preview mode.
    All edits persist in localStorage with zero backend dependencies.
    ====================================================================== */
@@ -20,7 +20,7 @@ import {
   buildLiveTripFromOSMPois
 } from './liveSearch.js';
 
-const STORAGE_KEY = 'cadence_travel_state_v9';
+const STORAGE_KEY = 'thadami_travel_state_v1';
 
 let activeLeafletMap = null;
 let dragSourceIdx = null;
@@ -1676,7 +1676,7 @@ function bindDynamicHandlers(trip, day, schedule, fuelSummary) {
       if (deferredInstallPrompt) {
         deferredInstallPrompt.prompt();
         const choice = await deferredInstallPrompt.userChoice;
-        toast(choice.outcome === 'accepted' ? 'Installing Cadence!' : 'Install dismissed');
+        toast(choice.outcome === 'accepted' ? 'Installing Thadami!' : 'Install dismissed');
         deferredInstallPrompt = null;
       } else {
         toast('On Android Chrome: tap ⋮ → Install app / Add to Home screen');
