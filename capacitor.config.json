@@ -1,0 +1,20 @@
+{
+  "appId": "io.github.deepaksridhar.cadence",
+  "appName": "Cadence",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "StatusBar": {
+      "backgroundColor": "#0F5A4A",
+      "style": "LIGHT",
+      "overlaysWebView": false
+    },
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "backgroundColor": "#F6F3EC",
+      "showSpinner": false
+    }
+  }
+}

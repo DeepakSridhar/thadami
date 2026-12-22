@@ -1,0 +1,21 @@
+{
+  "name": "cadence-travel-companion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cadence Travel Companion — Web + Capacitor Android App",
+  "scripts": {
+    "sync:web": "node -e \"const fs=require('fs'),p=require('path');fs.rmSync('www',{recursive:true,force:true});fs.mkdirSync('www',{recursive:true});for(const f of ['index.html','manifest.json','sw.js'])fs.copyFileSync(f,p.join('www',f));for(const d of ['css','js','assets'])fs.cpSync(d,p.join('www',d),{recursive:true});\"",
+    "android:init": "npm run sync:web && npx cap add android && npx cap sync android",
+    "android:sync": "npm run sync:web && npx cap sync android",
+    "android:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/splash-screen": "^6.0.3",
+    "@capacitor/status-bar": "^6.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}

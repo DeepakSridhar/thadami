@@ -1,0 +1,13 @@
+# Dependencies & build outputs
+node_modules/
+www/
+android/
+ios/
+dist/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
